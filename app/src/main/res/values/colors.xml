@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Light Theme (White Background + Light Grey Surfaces) -->
+    <color name="bg_primary">#FFFFFF</color>
+    <color name="bg_secondary">#F4F6F9</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_elevated">#F8FAFC</color>
+    <color name="card_border">#E2E8F0</color>
+
+    <!-- Brand Identity -->
+    <color name="ic_launcher_background">#1A232E</color>
+    <color name="navy_primary">#101D35</color>
+    <color name="navy_secondary">#1B2E4E</color>
+    <color name="navy_button_bg">#101D35</color>
+    <color name="gold_accent">#F5C928</color>
+    <color name="gold_dark">#D9AD14</color>
+    <color name="gold_soft">#FEF7DC</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#101D35</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_on_navy">#FFFFFF</color>
+    <color name="text_on_navy_sub">#CBD5E1</color>
+    <color name="text_on_gold">#101D35</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="price_text">#101D35</color>
+    <color name="link_text">#101D35</color>
+    <color name="icon_on_surface">#101D35</color>
+
+    <!-- Capsule Navigation -->
+    <color name="capsule_bg">#101D35</color>
+    <color name="capsule_border">#253A5E</color>
+    <color name="capsule_icon_inactive">#CBD5E1</color>
+    <color name="capsule_icon_active">#101D35</color>
+    <color name="capsule_circle_inactive">#1D2E4C</color>
+
+    <!-- Drawer Active Highlight -->
+    <color name="drawer_active_bg">#FEF7DC</color>
+    <color name="drawer_divider">#E2E8F0</color>
+
+    <!-- Semantic Status Pill Colors (Light Theme) -->
+    <color name="status_success">#15803D</color>
+    <color name="status_success_bg">#DCFCE7</color>
+    <color name="status_warning">#B45309</color>
+    <color name="status_warning_bg">#FEF3C7</color>
+    <color name="status_error">#B91C1C</color>
+    <color name="status_error_bg">#FEE2E2</color>
+    <color name="status_info">#1D4ED8</color>
+    <color name="status_info_bg">#DBEAFE</color>
+    <color name="status_neutral">#334155</color>
+    <color name="status_neutral_bg">#E2E8F0</color>
+
+    <color name="divider_color">#E2E8F0</color>
+    <color name="ripple_color">#1AF5C928</color>
+</resources>

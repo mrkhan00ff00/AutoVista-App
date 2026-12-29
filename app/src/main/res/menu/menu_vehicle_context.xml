@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/ctx_view_details"
+        android:title="View Details" />
+    <item
+        android:id="@+id/ctx_toggle_favorite"
+        android:title="Add / Remove Favorite" />
+    <item
+        android:id="@+id/ctx_add_compare"
+        android:title="Add to Compare" />
+    <item
+        android:id="@+id/ctx_edit_vehicle"
+        android:title="Edit Vehicle" />
+    <item
+        android:id="@+id/ctx_delete_vehicle"
+        android:title="Delete Listing" />
+</menu>

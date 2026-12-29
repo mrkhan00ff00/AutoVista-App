@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.automarket.app.fragments.HomeFragment"
+        android:label="AutoVista" />
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.automarket.app.fragments.SearchFragment"
+        android:label="Search Cars" />
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.automarket.app.fragments.FavoritesFragment"
+        android:label="My Favorites" />
+
+    <fragment
+        android:id="@+id/activityFragment"
+        android:name="com.automarket.app.fragments.ActivityFragment"
+        android:label="My Activity" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.automarket.app.fragments.ProfileFragment"
+        android:label="Profile" />
+
+    <fragment
+        android:id="@+id/sellerDashboardFragment"
+        android:name="com.automarket.app.fragments.SellerDashboardFragment"
+        android:label="Seller Dashboard" />
+
+    <fragment
+        android:id="@+id/sellerListingsFragment"
+        android:name="com.automarket.app.fragments.SellerListingsFragment"
+        android:label="My Listings" />
+
+    <fragment
+        android:id="@+id/sellerRequestsFragment"
+        android:name="com.automarket.app.fragments.SellerRequestsFragment"
+        android:label="Buyer Requests" />
+
+    <fragment
+        android:id="@+id/adminDashboardFragment"
+        android:name="com.automarket.app.fragments.AdminDashboardFragment"
+        android:label="Admin Dashboard" />
+
+    <fragment
+        android:id="@+id/adminApplicationsFragment"
+        android:name="com.automarket.app.fragments.AdminApplicationsFragment"
+        android:label="Seller Applications" />
+
+    <fragment
+        android:id="@+id/adminListingsFragment"
+        android:name="com.automarket.app.fragments.AdminListingsFragment"
+        android:label="Vehicle Management" />
+
+    <fragment
+        android:id="@+id/adminUsersFragment"
+        android:name="com.automarket.app.fragments.AdminUsersFragment"
+        android:label="User Management" />
+
+    <fragment
+        android:id="@+id/adminReportsFragment"
+        android:name="com.automarket.app.fragments.AdminReportsFragment"
+        android:label="Reports Moderation" />
+
+    <fragment
+        android:id="@+id/adminBookingsFragment"
+        android:name="com.automarket.app.fragments.AdminBookingsFragment"
+        android:label="Bookings &amp; Inquiries" />
+
+</navigation>

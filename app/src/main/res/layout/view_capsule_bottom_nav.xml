@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="82dp"
+    app:cardBackgroundColor="@color/capsule_bg"
+    app:cardCornerRadius="@dimen/capsule_radius"
+    app:cardElevation="14dp"
+    app:strokeColor="@color/capsule_border"
+    app:strokeWidth="1.2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="6dp">
+
+        <!-- Slot 1 -->
+        <LinearLayout
+            android:id="@+id/navSlot1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="2dp">
+
+            <FrameLayout
+                android:id="@+id/navCircle1"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_gold_circle"
+                android:elevation="2dp">
+
+                <ImageView
+                    android:id="@+id/navIcon1"
+                    android:layout_width="21dp"
+                    android:layout_height="21dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Nav 1"
+                    android:src="@drawable/ic_home"
+                    app:tint="@color/capsule_icon_active" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/navLabel1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/nav_home"
+                android:textColor="@color/gold_accent"
+                android:textSize="10.5sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Slot 2 -->
+        <LinearLayout
+            android:id="@+id/navSlot2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="2dp">
+
+            <FrameLayout
+                android:id="@+id/navCircle2"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_capsule_circle_inactive">
+
+                <ImageView
+                    android:id="@+id/navIcon2"
+                    android:layout_width="21dp"
+                    android:layout_height="21dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Nav 2"
+                    android:src="@drawable/ic_search"
+                    app:tint="@color/capsule_icon_inactive" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/navLabel2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/nav_search"
+                android:textColor="@color/capsule_icon_inactive"
+                android:textSize="10.5sp" />
+        </LinearLayout>
+
+        <!-- Slot 3 -->
+        <LinearLayout
+            android:id="@+id/navSlot3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="2dp">
+
+            <FrameLayout
+                android:id="@+id/navCircle3"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_capsule_circle_inactive">
+
+                <ImageView
+                    android:id="@+id/navIcon3"
+                    android:layout_width="21dp"
+                    android:layout_height="21dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Nav 3"
+                    android:src="@drawable/ic_heart_filled"
+                    app:tint="@color/capsule_icon_inactive" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/navLabel3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/nav_favorites"
+                android:textColor="@color/capsule_icon_inactive"
+                android:textSize="10.5sp" />
+        </LinearLayout>
+
+        <!-- Slot 4 -->
+        <LinearLayout
+            android:id="@+id/navSlot4"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="2dp">
+
+            <FrameLayout
+                android:id="@+id/navCircle4"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_capsule_circle_inactive">
+
+                <ImageView
+                    android:id="@+id/navIcon4"
+                    android:layout_width="21dp"
+                    android:layout_height="21dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Nav 4"
+                    android:src="@drawable/ic_notifications"
+                    app:tint="@color/capsule_icon_inactive" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/navLabel4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/nav_activity"
+                android:textColor="@color/capsule_icon_inactive"
+                android:textSize="10.5sp" />
+        </LinearLayout>
+
+        <!-- Slot 5 -->
+        <LinearLayout
+            android:id="@+id/navSlot5"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="2dp">
+
+            <FrameLayout
+                android:id="@+id/navCircle5"
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="@drawable/bg_capsule_circle_inactive">
+
+                <ImageView
+                    android:id="@+id/navIcon5"
+                    android:layout_width="21dp"
+                    android:layout_height="21dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Nav 5"
+                    android:src="@drawable/ic_profile"
+                    app:tint="@color/capsule_icon_inactive" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/navLabel5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/nav_profile"
+                android:textColor="@color/capsule_icon_inactive"
+                android:textSize="10.5sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

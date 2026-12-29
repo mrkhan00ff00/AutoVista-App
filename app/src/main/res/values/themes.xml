@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AutoMarket" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/navy_primary</item>
+        <item name="colorOnPrimary">@color/text_on_navy</item>
+        <item name="colorSecondary">@color/gold_accent</item>
+        <item name="colorOnSecondary">@color/text_on_gold</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+        <item name="android:colorBackground">@color/bg_primary</item>
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/bg_secondary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/card_border</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:statusBarColor">@color/navy_primary</item>
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+        <item name="android:windowAnimationStyle">@style/AutoMarket.ActivityAnimation</item>
+    </style>
+
+    <style name="Theme.AutoMarket.Splash" parent="Theme.AutoMarket">
+        <item name="android:windowBackground">@color/ic_launcher_background</item>
+        <item name="android:statusBarColor">@color/ic_launcher_background</item>
+        <item name="android:navigationBarColor">@color/ic_launcher_background</item>
+    </style>
+
+    <style name="AutoMarket.ActivityAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/slide_in_right</item>
+        <item name="android:activityOpenExitAnimation">@anim/slide_out_left</item>
+        <item name="android:activityCloseEnterAnimation">@anim/slide_in_left</item>
+        <item name="android:activityCloseExitAnimation">@anim/slide_out_right</item>
+    </style>
+
+    <style name="AutoMarket.Button.Gold" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/gold_accent</item>
+        <item name="android:textColor">@color/text_on_gold</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">@dimen/button_radius</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:stateListAnimator">@animator/btn_scale_press</item>
+    </style>
+
+    <style name="AutoMarket.Button.Navy" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/navy_button_bg</item>
+        <item name="android:textColor">@color/text_on_navy</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">@dimen/button_radius</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:stateListAnimator">@animator/btn_scale_press</item>
+    </style>
+
+    <style name="AutoMarket.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/card_border</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">@dimen/button_radius</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:stateListAnimator">@animator/btn_scale_press</item>
+    </style>
+</resources>

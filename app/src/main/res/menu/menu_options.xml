@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search_quick"
+        android:icon="@drawable/ic_search"
+        android:title="@string/nav_browse_cars"
+        app:iconTint="@color/text_on_navy"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_refresh"
+        android:icon="@drawable/ic_refresh"
+        android:title="Refresh Data"
+        app:iconTint="@color/text_on_navy"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_sort_price_asc"
+        android:icon="@drawable/ic_sort"
+        android:title="Sort: Price Low to High"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_sort_price_desc"
+        android:title="Sort: Price High to Low"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_sort_year_desc"
+        android:title="Sort: Newest Year"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_currency_rates"
+        android:title="Live Currency Rates (Frankfurter API)"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_toggle_theme"
+        android:title="Toggle Day / Night Mode"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_logout"
+        android:icon="@drawable/ic_logout"
+        android:title="@string/nav_logout"
+        app:showAsAction="never" />
+</menu>

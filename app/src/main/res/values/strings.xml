@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoVista</string>
+    <string name="app_tagline">Buy • Sell • Drive</string>
+    <string name="hero_title">Find Your\nPerfect Car</string>
+    <string name="hero_subtitle">Verified Pakistani Listings • Live API Specs</string>
+    <string name="browse_cars">Browse Cars</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to buy, sell, book test drives &amp; save favorites</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join AutoVista as a Buyer</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="phone_hint">Phone Number (e.g. 0300-1234567)</string>
+    <string name="city_hint">City (e.g. Lahore, Karachi, Islamabad)</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Create Account</string>
+    <string name="btn_sign_up">Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="forgot_password_title">Account Recovery</string>
+    <string name="forgot_password_desc">Enter your registered email address for local demo recovery verification (no real email is dispatched offline).</string>
+    <string name="reset_password_title">Reset Password</string>
+    <string name="reset_password_desc">Choose a strong new password (minimum 6 characters).</string>
+    <string name="btn_verify_email">Verify Account</string>
+    <string name="btn_reset_password">Save New Password</string>
+    <string name="guest_login_prompt_msg">Please log in to continue.</string>
+    <string name="guest_login_prompt_sub">Sign in or create an AutoVista account to save favorites, send inquiries, submit Buy Now requests, or book test drives.</string>
+
+    <!-- Admin Access -->
+    <string name="admin_login_title">Administrator Portal</string>
+    <string name="admin_login_subtitle">Authorized AutoVista demo administrator sign-in only</string>
+    <string name="admin_username_hint">Admin Username / Email</string>
+
+    <!-- Become a Seller -->
+    <string name="become_seller">Become a Seller</string>
+    <string name="become_seller_sub">Apply to list &amp; sell vehicles on AutoVista</string>
+    <string name="submit_application">Submit Application</string>
+
+    <!-- Roles -->
+    <string name="role_guest">GUEST</string>
+    <string name="role_buyer">BUYER</string>
+    <string name="role_seller">SELLER</string>
+    <string name="role_admin">ADMIN</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_browse_cars">Browse Cars</string>
+    <string name="nav_public_browse">Public Vehicle Browsing</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_my_bookings">My Bookings</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_seller_dashboard">Dashboard</string>
+    <string name="nav_my_listings">My Listings</string>
+    <string name="nav_add_new_vehicle">Add Car</string>
+    <string name="nav_inquiries">Inquiries</string>
+    <string name="nav_booking_requests">Booking Requests</string>
+    <string name="nav_admin_dashboard">Admin Dashboard</string>
+    <string name="nav_seller_applications">Seller Applications</string>
+    <string name="nav_listing_management">Vehicle Management</string>
+    <string name="nav_user_management">User Management</string>
+    <string name="nav_reports_management">Reports</string>
+    <string name="nav_admin_bookings">Bookings</string>
+    <string name="nav_listings">Listings</string>
+    <string name="nav_add_car">Add Car</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_approvals">Approvals</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_users">Users</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_compare">Compare Cars</string>
+    <string name="nav_logout">Logout</string>
+
+    <!-- Common Actions -->
+    <string name="apply_filters">Apply Filters</string>
+    <string name="reset_filters">Reset</string>
+    <string name="clear_filters">Clear Filters</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="book_test_drive">Book Test Drive</string>
+    <string name="contact_seller">Contact Seller</string>
+    <string name="add_to_compare">Add to Compare</string>
+    <string name="remove_from_compare">Remove Compare</string>
+    <string name="add_vehicle">Add Vehicle</string>
+    <string name="save_vehicle">Save Vehicle</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="change_photo">Change Photo</string>
+    <string name="compare_now">Compare</string>
+    <string name="featured_cars">Featured Cars</string>
+    <string name="recently_added">Recently Added</string>
+    <string name="recommended_vehicles">Recommended Vehicles</string>
+    <string name="popular_brands">Popular Brands</string>
+    <string name="car_categories">Browse by Body Type</string>
+    <string name="see_all">See All</string>
+
+    <!-- Validation & Feedback -->
+    <string name="err_required">This field is required</string>
+    <string name="err_invalid_email">Enter a valid email address</string>
+    <string name="err_password_short">Password must be at least 6 characters</string>
+    <string name="err_password_mismatch">Passwords do not match</string>
+    <string name="err_auth_failed">Invalid email or password</string>
+    <string name="err_admin_auth_failed">Invalid Admin username or password</string>
+    <string name="err_account_suspended">This account has been deactivated by Admin</string>
+    <string name="err_unauthorized_admin">Unauthorized: Admin access is restricted</string>
+    <string name="msg_no_results">No vehicles match your search or filters</string>
+    <string name="msg_no_favorites">No saved favorites yet. Tap the heart icon on any vehicle.</string>
+</resources>

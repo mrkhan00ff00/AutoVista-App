@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/pop_view_details"
+        android:title="View Details" />
+    <item
+        android:id="@+id/pop_edit_vehicle"
+        android:title="Edit Vehicle" />
+    <item
+        android:id="@+id/pop_mark_sold"
+        android:title="Mark as Sold" />
+    <item
+        android:id="@+id/pop_toggle_active"
+        android:title="Deactivate Listing" />
+    <item
+        android:id="@+id/pop_delete_vehicle"
+        android:title="Delete Listing" />
+    <item
+        android:id="@+id/pop_share_vehicle"
+        android:title="Share Vehicle" />
+</menu>

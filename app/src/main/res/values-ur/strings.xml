@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Alternative Language Resources (Urdu) for Assignment 2 -->
+    <string name="app_name">AutoVista</string>
+    <string name="app_tagline">خریدیں • بیچیں • چلائیں</string>
+    <string name="btn_login">لاگ ان</string>
+    <string name="btn_register">اکاؤنٹ بنائیں</string>
+    <string name="nav_home">ہوم</string>
+    <string name="nav_search">تلاش</string>
+    <string name="nav_favorites">پسندیدہ</string>
+    <string name="nav_activity">سرگرمی</string>
+    <string name="nav_profile">پروفائل</string>
+</resources>
